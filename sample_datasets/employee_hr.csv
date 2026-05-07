@@ -1,0 +1,461 @@
+employee_id,department,job_level,location,education,gender,age,hire_date,years_at_company,annual_salary,performance_score,satisfaction_score,training_hours,projects_completed,overtime_hours,monthly_absences,last_review_date,left_company
+EMP1401,Legal,Junior,Seattle,Bachelor,Non-binary,27,2011-05-17,0,,2.9,8.2,30,9,6.9,12,2024-11-25,No
+EMP1290,HR,Junior,Chicago,Bachelor,,60,2014-08-01,,38942,2.8,,32,2,11.7,9,2024-04-07,No
+EMP1258,Operations,Junior,Boston,PhD,Non-binary,40,2011-06-28,,45804,2.2,5.5,13,6,3.3,3,2024-01-15,No
+EMP1153,Finance,Senior,Boston,Master,Male,,2014-10-05,2,,3.8,,10,8,2.3,8,2024-10-03,No
+EMP1327,Legal,Director,Chicago,Bachelor,Female,49,2022-12-08,2,190877,4.1,,55,6,6.9,0,,No
+EMP1048,Marketing,Lead,Boston,PhD,,44,2006-05-12,18,126875,,5.0,24,5,1.0,4,2024-11-15,No
+EMP1344,Finance,Senior,Austin,Master,Male,62,2023-12-07,3,83960,3.3,4.7,17,13,1.5,10,2024-07-26,No
+EMP1373,Finance,Manager,Remote,Bachelor,Female,37,2008-10-24,18,,4.8,5.6,45,14,7.3,6,2024-08-31,Yes
+EMP1022,Sales,Junior,Seattle,Bachelor,Female,34,2023-01-13,8,41368,3.8,7.0,5,8,1.4,8,2024-04-21,No
+EMP1412,Engineering,Director,Chicago,Bachelor,,62,2017-05-17,0,162591,3.8,4.8,35,6,2.4,12,2024-03-02,Yes
+EMP1009,Operations,Director,New York,Master,,56,2021-05-16,0,162492,,5.7,56,1,9.8,11,2024-04-27,No
+EMP1380,Sales,Director,Remote,Bachelor,Female,34,2014-09-07,16,,3.8,3.7,17,15,6.7,60,2024-03-02,Yes
+EMP1179,Marketing,Mid,New York,High School,Non-binary,57,2021-12-08,19,66693,4.1,5.4,20,10,5.1,2,,No
+EMP1285,operations,Manager,Austin,Bachelor,Male,62,2008-08-08,11,500000,2.6,4.9,14,10,2.3,11,2024-10-09,No
+EMP1081,Legal,Junior,Boston,Master,,32,2017-03-17,3,46513,4.8,7.8,14,9,6.2,9,2024-05-15,No
+EMP1042,Finance,Lead,Seattle,Master,Female,23,2017-10-05,5,,,8.8,44,10,17.0,5,2024-05-04,No
+EMP1244,Operations,Lead,San Francisco,Bachelor,Female,56,2016-09-13,1,113455,4.0,5.4,20,12,3.0,2,2024-01-08,No
+EMP1280,Sales,Junior,Seattle,Bachelor,Female,43,2019-08-07,6,44361,3.7,,25,6,3.1,3,2024-02-08,No
+EMP1109,Marketing,Director,New York,Bachelor,,54,2010-10-28,3,310000,,,73,1,9.4,4,2024-04-19,Yes
+EMP1225,Operations,Mid,Boston,PhD,Non-binary,34,2021-06-21,6,67370,2.7,2.7,40,11,13.4,4,2024-12-04,No
+EMP1128,Finance,Mid,Seattle,Bachelor,Male,32,2019-02-10,0,63435,2.6,6.5,13,10,10.9,10,2024-07-03,No
+EMP1170,Sales,Senior,Boston,Bachelor,Female,28,2007-11-26,4,,3.3,7.4,12,3,7.7,9,2024-09-29,No
+EMP1410,Marketing,Lead,Austin,Master,Non-binary,52,2012-08-02,3,104678,1.5,9.1,39,13,4.2,8,2024-11-12,No
+EMP1337,Sales,Manager,Boston,Bachelor,Female,47,2007-07-01,17,,3.5,7.5,25,15,8.4,12,2024-12-28,No
+EMP1052,Legal,Director,New York,Bachelor,Non-binary,32,2004-06-01,4,187807,,10.0,36,2,5.8,6,2024-06-03,No
+EMP1098,Finance,Lead,Chicago,PhD,Male,49,2014-07-06,8,120992,,,77,4,1.1,8,2024-12-06,No
+EMP1185,Engineering,Manager,Chicago,Master,Male,47,2019-01-17,8,,3.4,4.5,44,10,7.3,8,2024-07-02,No
+EMP1209,HR,Manager,Boston,Bachelor,,53,2013-04-23,7,119507,2.4,4.4,68,7,6.3,9,2024-01-21,Yes
+EMP1291,Sales,Lead,Remote,High School,Female,54,2019-04-19,,119555,,5.8,28,1,9.0,3,2024-10-25,No
+EMP1282,Sales,Director,Remote,PhD,,56,2015-02-20,2,199667,,,42,6,2.3,9,2024-12-07,No
+EMP1191,Legal,Junior,Remote,Bachelor,Male,57,2008-09-04,,48595,3.0,3.2,9,1,4.2,10,2024-08-12,No
+EMP1341,Marketing,Senior,Seattle,Master,,56,2012-11-02,,104766,4.9,6.2,14,14,0.5,10,2024-01-17,No
+EMP1085,Marketing,Lead,New York,PhD,,30,2017-05-02,4,135452,2.4,5.8,77,4,4.5,7,2024-01-22,No
+EMP1374,Operations,Manager,Seattle,Bachelor,Female,59,2006-12-12,3,136426,,7.8,58,10,1.9,7,2024-01-25,Yes
+EMP1008,Sales,Mid,Chicago,PhD,,46,2016-08-08,5,65313,3.3,5.3,60,11,6.5,3,,No
+EMP1068,Operations,Lead,Seattle,Bachelor,Male,48,2009-02-19,8,100935,2.9,5.5,7,6,13.6,60,2024-09-02,No
+EMP1296,HR,Lead,New York,Bachelor,Female,27,2014-05-27,16,109640,4.1,,2,11,17.8,11,2024-02-21,No
+EMP1424,Operations,Manager,Austin,Master,Non-binary,32,2021-07-22,18,128398,3.6,4.4,26,12,1.6,9,2024-08-27,Yes
+EMP1385,Operations,Senior,San Francisco,Bachelor,Female,55,2023-01-31,,94381,,7.2,5,8,0.6,5,2024-11-25,No
+EMP1198,Sales,Manager,Boston,Bachelor,Male,37,2017-12-07,,155589,3.1,7.3,71,13,5.9,8,2024-09-14,No
+EMP1229,Sales,Mid,Remote,Master,Female,45,2023-06-29,12,83617,2.7,3.8,12,13,13.3,10,2024-02-11,No
+EMP1142,marketing,Manager,Remote,Bachelor,Male,32,2021-03-06,16,127465,2.3,8.3,7,12,9.7,7,2024-05-27,No
+EMP1293,Marketing,Lead,New York,PhD,Female,62,2009-10-28,19,132999,2.9,7.9,10,8,0.1,5,2024-11-20,No
+EMP1249,HR,Mid,Remote,High School,Male,53,2010-10-05,18,70308,3.1,5.6,26,10,11.7,6,2024-12-10,No
+EMP1422,Operations,Senior,New York,Bachelor,Male,46,2006-07-05,9,112010,3.1,8.9,16,10,4.3,12,2024-10-11,No
+EMP1121,HR,Manager,Seattle,Bachelor,,33,2011-06-09,0,155344,3.6,7.3,1,10,10.6,12,2024-09-21,No
+EMP1011,Legal,Director,Chicago,Bachelor,Female,33,2005-03-11,4,,4.6,9.4,77,14,13.1,1,2024-03-23,No
+EMP1400,Engineering,Senior,Remote,PhD,,46,2015-07-03,16,114239,2.3,6.6,51,14,10.3,6,2024-08-10,Yes
+EMP1017,Sales,Senior,Remote,Bachelor,Male,22,2016-09-07,13,112823,4.0,3.8,14,5,0.8,8,2024-01-18,No
+EMP1221,hr,Director,New York,High School,Non-binary,37,2020-09-30,16,157683,4.6,,19,11,3.6,11,2024-02-26,Yes
+EMP1366,HR,Mid,Seattle,Bachelor,Female,42,2015-02-10,14,500000,2.7,4.5,36,6,2.5,2,2024-01-17,No
+EMP1091,Marketing,Junior,Remote,Bachelor,Female,25,2023-01-20,8,51141,4.6,9.9,24,2,4.2,12,2024-07-18,No
+EMP1392,Legal,Junior,San Francisco,High School,Female,34,2004-12-14,,51377,4.2,,25,5,3.2,8,2024-10-10,No
+EMP1093,Marketing,Lead,New York,Master,,42,2011-03-23,0,133456,3.6,7.3,67,4,0.8,2,2024-11-10,No
+EMP1164,Finance,Director,Seattle,Master,Female,51,2017-03-19,10,148490,4.6,6.2,72,13,4.8,1,2024-01-29,Yes
+EMP1252,Legal,Senior,Seattle,Bachelor,Female,27,2022-02-28,12,106899,2.7,7.6,19,9,25.5,7,2024-11-19,No
+EMP1284,Finance,Senior,Remote,Bachelor,Female,51,2021-11-13,11,115434,2.8,6.5,70,13,8.8,11,2024-04-05,No
+EMP1271,Operations,Manager,Seattle,Bachelor,Male,34,2010-10-25,18,128418,,6.7,64,5,6.5,2,2024-03-08,No
+EMP1044,Legal,Manager,Remote,Bachelor,Non-binary,45,2021-09-10,0,115854,3.2,8.7,0,10,14.1,9,2024-05-05,Yes
+EMP1409,Sales,Mid,Remote,Master,Male,30,2013-10-20,13,67473,3.2,,76,7,2.5,1,2024-05-03,Yes
+EMP1418,Sales,Senior,Boston,Bachelor,,47,2011-04-03,20,113248,4.5,4.8,26,14,9.9,2,2024-03-23,No
+EMP1132,Sales,Junior,Boston,Bachelor,Male,35,2013-12-11,2,39115,3.3,8.2,12,11,10.5,10,2024-10-29,No
+EMP1363,HR,Manager,Seattle,Master,Female,44,2008-02-20,12,132582,2.9,,60,9,5.7,4,2024-02-18,No
+EMP1133,Engineering,Lead,Chicago,Master,Female,41,2017-09-06,14,113353,2.2,7.8,49,5,10.8,2,2024-11-10,No
+EMP1187,Sales,Director,New York,Bachelor,Non-binary,62,2020-07-24,6,,,,66,10,8.4,11,2024-02-19,No
+EMP1018,Marketing,Manager,Remote,Bachelor,Female,50,2015-01-24,,149173,3.4,4.9,41,9,15.9,8,2024-02-24,No
+EMP1104,engineering,Manager,Remote,Bachelor,Non-binary,44,2016-12-18,5,130072,2.3,8.9,46,6,2.9,6,2024-03-21,No
+EMP1227,Sales,Junior,Remote,Master,,26,2015-10-03,1,47579,3.8,5.1,60,1,5.6,6,,No
+EMP1180,Legal,Senior,Chicago,High School,Male,61,2016-02-28,5,112759,3.0,7.5,26,15,3.4,10,2024-02-11,No
+EMP1214,Finance,Lead,Remote,Bachelor,Non-binary,28,2005-08-24,11,119432,2.8,9.6,69,7,15.5,0,2024-02-21,No
+EMP1222,Legal,Senior,Chicago,Master,Female,44,2019-08-09,14,99595,4.2,6.4,11,10,15.2,9,2024-02-24,Yes
+EMP1108,HR,Junior,Chicago,Master,Male,23,2018-04-16,16,48519,3.7,6.1,18,1,12.4,1,2024-08-20,No
+EMP1015,Finance,Director,Seattle,Master,Non-binary,26,2019-11-06,16,181119,2.4,4.3,4,7,1.3,0,2024-01-26,No
+EMP1003,Engineering,Junior,New York,Bachelor,Female,33,2015-01-18,13,41986,3.2,,36,1,15.0,9,2024-06-21,No
+EMP1404,Engineering,Junior,Boston,Bachelor,Female,42,2017-08-27,,,4.6,9.4,47,5,4.6,11,2024-11-04,No
+EMP1428,Engineering,Mid,New York,Master,Male,,2008-07-06,2,85352,,4.1,80,1,7.6,1,2024-06-01,No
+EMP1073,Finance,Junior,Seattle,PhD,Non-binary,31,2011-10-04,1,8000,2.2,5.4,62,4,19.2,10,2024-06-26,Yes
+EMP1279,Legal,Director,Austin,Master,Female,44,2004-07-25,1,,3.1,6.2,52,14,9.1,3,2024-04-20,No
+EMP1394,Legal,Manager,San Francisco,High School,Female,49,2020-07-12,,,3.9,7.4,17,7,1.5,4,2024-02-07,No
+EMP1312,Sales,Manager,San Francisco,Bachelor,Male,25,2013-08-02,13,151140,5.1,5.1,40,10,22.4,60,2024-05-25,No
+EMP1122,Marketing,Manager,San Francisco,PhD,Non-binary,46,2015-12-27,,115454,2.8,10.0,75,13,2.1,7,2024-07-27,No
+EMP1012,Marketing,Senior,Austin,Master,Male,59,2011-09-16,9,310000,,7.5,40,14,1.4,0,2024-05-18,No
+EMP1232,HR,Manager,Chicago,PhD,Male,50,2021-02-01,9,123801,2.2,7.5,54,10,1.5,5,2024-03-30,No
+EMP1398,Sales,Manager,New York,High School,Male,57,2022-09-13,13,129717,3.8,4.8,56,10,1.8,11,2024-06-21,No
+EMP1095,Operations,Director,Remote,Bachelor,Female,34,2021-06-26,17,166524,4.8,3.0,42,15,7.4,60,2024-04-11,Yes
+EMP1433,Operations,Director,Remote,Master,Female,37,2007-07-11,19,195962,2.9,3.0,69,13,0.9,0,2024-12-17,No
+EMP1381,Engineering,Mid,Austin,High School,Male,47,2016-03-01,6,77843,2.1,7.1,18,5,6.7,1,,No
+EMP1377,Sales,Lead,New York,Bachelor,,48,2004-02-20,6,122664,,4.0,18,12,8.8,6,2024-03-11,No
+EMP1158,HR,Junior,Austin,High School,Female,33,2007-10-20,12,44840,3.2,8.9,55,3,1.1,3,,No
+EMP1111,Sales,Director,Seattle,Master,,45,2020-09-26,3,151408,4.6,5.6,21,12,1.8,6,2024-04-12,No
+EMP1076,Legal,Senior,Remote,Bachelor,Female,38,2020-11-29,,91098,3.6,4.3,46,15,2.1,4,2024-12-30,No
+EMP1423,Legal,Senior,Remote,Bachelor,Female,32,2010-11-12,9,106383,2.6,2.6,38,7,8.9,10,2024-03-01,No
+EMP1200,Legal,Lead,Chicago,PhD,Female,61,2015-09-05,5,135892,2.9,7.1,52,6,9.4,10,2024-08-11,No
+EMP1173,HR,Mid,Chicago,Bachelor,Male,33,2006-08-04,16,,2.7,5.6,59,6,4.5,12,2024-04-07,Yes
+EMP1151,Finance,Senior,Boston,PhD,Male,41,2010-05-23,,116472,3.2,6.4,39,14,0.4,3,2024-04-02,No
+EMP1357,Sales,Mid,Boston,Bachelor,Non-binary,47,2021-04-13,8,80530,3.4,6.1,11,3,4.4,12,2024-12-09,No
+EMP1021,HR,Senior,Remote,Bachelor,,33,2013-09-23,4,100145,3.9,,51,10,13.5,12,,Yes
+EMP1322,Marketing,Lead,Seattle,Bachelor,Female,26,2012-09-20,1,,4.7,5.4,5,6,0.2,12,2024-06-24,No
+EMP1239,Legal,Mid,Austin,Bachelor,Female,32,2014-12-15,1,87087,4.7,4.6,21,2,5.4,12,2024-10-28,No
+EMP1354,Operations,Senior,Boston,Bachelor,Female,53,2015-10-19,7,112516,2.7,4.3,55,7,21.8,10,2024-06-07,No
+EMP1096,Finance,Junior,New York,Master,Male,36,2017-08-17,12,47555,3.7,10.0,48,9,0.8,5,2024-09-24,Yes
+EMP1426,HR,Lead,Remote,High School,Female,34,2014-11-03,20,108359,3.1,8.7,40,5,5.5,9,2024-12-07,No
+EMP1168,HR,Director,Austin,Bachelor,Non-binary,,2006-05-15,20,140855,3.4,6.4,46,9,5.8,9,2024-11-27,No
+EMP1352,Legal,Lead,New York,Master,Non-binary,45,2011-03-06,16,135031,3.7,6.1,47,11,3.3,5,2024-01-17,No
+EMP1035,Marketing,Junior,New York,Bachelor,,45,2009-01-04,0,44711,2.3,10.0,29,11,6.6,4,,No
+EMP1286,Legal,Manager,New York,PhD,Female,50,2009-11-15,14,125757,3.4,5.7,58,2,10.8,5,2024-01-14,No
+EMP1324,Legal,Manager,Boston,Bachelor,Non-binary,56,2007-06-26,19,142885,3.0,,69,14,13.6,4,,Yes
+EMP1300,Engineering,Director,New York,Master,Non-binary,,2019-12-25,7,182577,2.6,9.7,20,9,3.0,11,,No
+EMP1130,Engineering,Director,San Francisco,High School,Female,40,2018-04-18,19,175211,5.7,5.7,64,7,6.5,11,2024-09-10,No
+EMP1391,Finance,Lead,San Francisco,Master,Female,53,2017-07-17,13,111756,2.4,5.6,65,9,2.7,7,2024-03-10,No
+EMP1328,HR,Director,Seattle,PhD,Non-binary,44,2007-07-29,0,191293,2.6,2.7,40,7,14.3,4,2024-10-26,No
+EMP1442,operations,Junior,San Francisco,Master,Male,22,2006-12-31,4,49408,3.7,4.7,3,13,0.8,9,2024-09-10,No
+EMP1174,Engineering,Senior,New York,Master,Male,38,2012-02-07,15,105851,3.0,9.1,56,8,0.6,12,2024-03-28,No
+EMP1208,Finance,Lead,Chicago,Master,Non-binary,28,2008-04-07,,118205,4.8,3.2,80,4,6.1,10,2024-04-29,Yes
+EMP1196,Finance,Lead,Remote,Master,Male,44,2011-04-23,13,125752,4.8,4.3,69,7,4.2,3,2024-02-16,No
+EMP1120,Sales,Manager,Austin,High School,,58,2010-07-06,14,,,7.6,7,10,10.6,9,2024-05-15,Yes
+EMP1001,finance,Director,Seattle,High School,Male,42,2009-03-10,8,163213,4.3,7.2,20,12,13.4,12,2024-03-31,No
+EMP1403,Engineering,Junior,New York,Master,Male,48,2023-07-21,0,44094,,4.1,69,5,1.3,10,,No
+EMP1273,HR,Director,New York,Bachelor,,22,2005-09-01,13,161220,3.7,5.6,52,2,7.0,1,2024-10-08,Yes
+EMP1339,Finance,Lead,San Francisco,Bachelor,Female,53,2011-03-02,9,119285,3.1,3.8,20,11,0.4,10,,Yes
+EMP1440,Engineering,Senior,San Francisco,PhD,Male,26,2013-06-03,16,500000,4.6,5.4,22,10,12.0,5,2024-05-29,No
+EMP1272,Marketing,Director,New York,High School,,45,2012-07-22,,136473,3.4,7.9,40,11,4.9,1,2024-01-17,No
+EMP1399,Finance,Junior,Austin,High School,Female,23,2004-10-08,16,44786,2.1,7.8,14,2,12.2,12,2024-03-12,No
+EMP1176,Legal,Lead,Boston,Master,Non-binary,35,2009-09-05,7,108450,4.2,7.9,16,1,2.0,1,2024-07-20,Yes
+EMP1031,Sales,Senior,New York,Bachelor,Male,25,2015-08-09,15,108455,-0.5,8.6,35,12,4.6,2,2024-03-14,No
+EMP1169,Operations,Mid,Remote,Master,,29,2023-03-14,11,72721,4.1,9.7,46,8,1.9,6,2024-02-09,No
+EMP1358,sales,Manager,Remote,Master,Male,42,2016-01-29,0,,4.1,5.7,40,12,0.8,4,,No
+EMP1351,Engineering,Senior,San Francisco,High School,,40,2009-09-23,12,112600,3.5,6.1,18,4,14.7,0,2024-12-15,No
+EMP1382,Legal,Senior,New York,Bachelor,Male,32,2014-10-21,,86522,3.6,5.5,59,4,20.3,1,2024-06-12,No
+EMP1037,Marketing,Lead,San Francisco,High School,Female,40,2005-03-14,18,112241,,3.5,24,6,3.4,7,2024-03-12,No
+EMP1154,Legal,Mid,Seattle,Bachelor,Female,,2016-04-03,5,76290,-1.0,8.0,64,15,1.2,9,2024-10-12,Yes
+EMP1007,Finance,Director,Remote,PhD,,60,2020-02-19,6,,,4.9,73,5,25.2,3,2024-07-21,No
+EMP1143,Marketing,Senior,Chicago,PhD,,36,2010-05-24,17,,3.5,5.6,58,12,2.3,10,2024-10-28,No
+EMP1144,Finance,Mid,Seattle,High School,Female,39,2006-10-30,16,82488,3.9,,74,14,3.1,9,2024-04-30,No
+EMP1190,Marketing,Senior,New York,Master,,58,2017-10-14,2,,4.4,5.8,70,3,5.5,9,2024-12-16,Yes
+EMP1223,Engineering,Lead,Boston,Master,Non-binary,59,2007-01-10,16,133775,4.6,,2,15,4.3,0,2024-09-24,Yes
+EMP1088,Engineering,Lead,San Francisco,High School,Male,33,2013-09-04,,140343,3.8,4.0,33,4,18.8,5,2024-11-08,No
+EMP1152,Finance,Lead,Chicago,Bachelor,,40,2021-01-30,20,140872,4.8,8.7,51,1,6.9,9,2024-06-16,No
+EMP1238,Legal,Junior,Remote,Master,Female,31,2013-05-25,,48008,3.5,7.3,44,10,2.2,11,2024-08-07,No
+EMP1056,Engineering,Manager,Boston,Master,Male,47,2013-01-29,17,115058,2.5,9.9,58,13,7.6,12,2024-09-23,No
+EMP1276,Operations,Manager,Remote,Bachelor,Male,32,2018-10-24,5,155961,3.5,2.9,70,13,3.8,12,2024-10-06,No
+EMP1256,Engineering,Manager,New York,Master,,,2013-07-15,8,128921,3.9,,37,9,7.6,2,2024-07-26,Yes
+EMP1278,Engineering,Manager,Boston,Master,Male,23,2010-12-19,14,159253,3.9,5.3,9,4,6.6,2,,No
+EMP1421,HR,Mid,San Francisco,Master,Non-binary,23,2011-01-19,17,83109,3.7,4.2,68,14,7.0,11,,No
+EMP1066,Legal,Director,Boston,Bachelor,Male,28,2009-07-20,6,151600,3.7,5.1,36,8,0.9,4,2024-05-03,Yes
+EMP1126,HR,Director,New York,Bachelor,Male,30,2017-06-24,19,180697,3.9,6.1,30,2,11.3,0,2024-04-30,No
+EMP1446,marketing,Manager,Chicago,Master,Male,48,2022-10-11,17,141998,3.6,2.5,28,11,13.2,11,2024-12-14,No
+EMP1283,Sales,Senior,Remote,Master,,30,2017-12-03,18,105379,,7.7,71,12,4.4,6,2024-03-16,No
+EMP1429,HR,Lead,Chicago,Bachelor,Female,58,2008-07-14,0,100335,,3.8,36,3,7.1,1,2024-04-24,No
+EMP1267,Finance,Senior,Austin,High School,,48,2023-08-07,6,107205,3.8,6.9,23,11,1.1,7,2024-04-08,No
+EMP1026,Marketing,Lead,Boston,Bachelor,Male,,2005-06-04,15,127707,3.9,1.0,16,11,11.7,11,,No
+EMP1330,Operations,Director,San Francisco,High School,Female,46,2020-12-16,19,161207,2.7,10.0,63,9,15.3,8,2024-11-27,No
+EMP1265,Operations,Senior,Seattle,Master,,61,2010-08-10,17,112056,2.9,8.8,11,2,20.6,2,2024-01-07,No
+EMP1115,HR,Junior,Remote,Bachelor,Female,52,2008-08-01,0,44455,3.7,10.0,21,12,2.2,0,2024-01-06,Yes
+EMP1118,Legal,Mid,Boston,Master,,22,2011-12-15,16,68791,,8.0,11,1,8.5,12,2024-11-06,No
+EMP1069,Operations,Lead,Seattle,Master,Female,41,2023-06-08,20,101147,3.9,6.2,40,1,5.4,10,2024-07-16,No
+EMP1000,HR,Lead,San Francisco,Master,Female,36,2016-05-26,2,115371,4.4,5.6,47,14,4.2,2,2024-04-01,Yes
+EMP1047,Operations,Lead,Austin,High School,Non-binary,,2020-02-26,15,122319,3.9,8.5,2,4,1.6,3,2024-09-29,No
+EMP1139,Sales,Mid,Remote,High School,Female,31,2021-09-29,2,75222,3.5,3.9,33,14,8.1,7,2024-04-10,No
+EMP1438,Sales,Director,San Francisco,Master,,29,2014-01-15,9,178395,,,14,8,9.2,10,2024-03-20,No
+EMP1137,HR,Director,San Francisco,Master,,61,2015-07-02,4,153991,2.1,9.4,52,9,0.5,6,,No
+EMP1304,Operations,Lead,Remote,Master,Male,43,2016-05-13,4,104514,2.4,5.4,78,15,12.0,12,2024-05-24,Yes
+EMP1059,Legal,Junior,Austin,Bachelor,Female,,2005-04-28,16,43539,4.6,3.4,12,6,16.1,45,2024-06-30,No
+EMP1308,Legal,Senior,New York,Bachelor,Female,,2021-11-23,13,107454,3.7,7.9,49,9,10.5,10,2024-01-15,No
+EMP1431,Legal,Director,Boston,Master,Male,49,2010-08-17,16,191432,2.2,8.0,20,8,2.6,1,2024-01-07,No
+EMP1262,Legal,Director,New York,Master,Female,49,2007-12-21,20,,2.5,5.6,32,2,17.7,5,2024-01-15,No
+EMP1397,Engineering,Lead,Remote,Bachelor,,57,2014-07-17,17,135359,3.0,5.9,25,1,4.4,1,2024-10-19,No
+EMP1034,Marketing,Mid,Austin,High School,,50,2018-04-13,18,82517,4.8,3.4,60,6,3.0,7,2024-01-08,No
+EMP1218,Legal,Lead,Remote,Bachelor,Female,27,2016-05-10,19,125427,2.9,,36,9,5.1,8,2024-01-14,Yes
+EMP1216,Finance,Mid,Austin,Master,Non-binary,45,2014-11-23,14,71766,3.9,6.6,43,4,1.0,1,2024-07-30,No
+EMP1243,Sales,Lead,Remote,Master,,62,2018-01-06,19,125221,3.8,7.7,50,12,18.1,7,2024-11-17,No
+EMP1141,Marketing,Senior,Austin,High School,Female,32,2011-09-18,20,,4.4,8.2,24,9,2.6,10,2024-11-28,No
+EMP1434,Engineering,Director,Austin,PhD,Non-binary,46,2005-10-18,2,188696,4.7,4.9,61,3,2.9,8,2024-01-05,No
+EMP1039,Engineering,Junior,Boston,PhD,Female,45,2011-08-19,5,49041,5.0,7.6,76,1,7.3,10,,No
+EMP1346,marketing,Director,San Francisco,Bachelor,,28,2008-06-12,14,191916,2.9,5.2,28,5,8.7,0,2024-09-22,No
+EMP1315,Finance,Manager,Boston,Bachelor,Male,25,2005-07-31,6,131014,2.7,6.1,24,5,8.3,8,2024-01-03,No
+EMP1002,Engineering,Mid,Chicago,Master,Male,27,2020-08-16,20,,2.1,8.9,16,6,13.5,0,2024-11-03,No
+EMP1443,Legal,Mid,Seattle,Bachelor,Female,58,2023-09-29,,73120,5.4,5.8,7,2,7.4,11,2024-11-09,No
+EMP1107,Engineering,Mid,Boston,Bachelor,Male,,2016-06-07,6,67832,3.8,6.6,55,7,7.1,8,2024-08-08,No
+EMP1242,Legal,Director,New York,Master,Female,45,2005-05-28,8,156560,5.1,8.2,40,8,11.9,8,2024-05-02,Yes
+EMP1378,Engineering,Director,Seattle,PhD,,52,2007-02-05,11,175518,,7.4,3,4,9.0,4,2024-02-20,No
+EMP1190,Marketing,Senior,New York,Master,,58,2017-10-14,2,,4.4,5.8,70,3,5.5,9,2024-12-16,Yes
+EMP1029,Sales,Junior,Boston,Bachelor,Female,33,2009-10-31,0,53759,3.5,6.2,59,5,18.9,11,2024-11-18,No
+EMP1355,Engineering,Director,Chicago,Bachelor,Non-binary,45,2005-09-14,4,,3.3,8.8,64,3,2.4,4,2024-12-04,No
+EMP1078,Engineering,Manager,Remote,PhD,Female,42,2021-01-02,11,159269,1.6,9.4,56,10,8.9,1,2024-07-26,Yes
+EMP1326,Operations,Manager,San Francisco,Master,Non-binary,,2005-06-29,0,137877,3.6,5.9,15,10,17.1,1,2024-12-14,No
+EMP1166,Marketing,Director,New York,Master,Male,40,2019-06-17,0,179926,3.6,2.7,1,7,2.2,6,2024-07-31,No
+EMP1246,HR,Mid,Seattle,Bachelor,Non-binary,57,2014-03-12,9,73575,1.8,8.2,34,15,16.6,12,2024-04-21,No
+EMP1234,Legal,Junior,Boston,High School,Female,37,2007-06-20,0,44734,3.5,3.2,31,10,11.9,8,2024-12-20,No
+EMP1088,Engineering,Lead,San Francisco,High School,Male,33,2013-09-04,,140343,3.8,4.0,33,4,18.8,5,2024-11-08,No
+EMP1082,hr,Manager,Austin,Bachelor,Male,31,2010-02-08,20,140235,1.9,,19,4,7.9,8,2024-10-09,No
+EMP1259,Finance,Director,San Francisco,Bachelor,Non-binary,46,2010-02-09,2,148447,3.9,5.4,30,7,13.9,5,2024-11-09,No
+EMP1090,Operations,Junior,San Francisco,Bachelor,,57,2013-11-03,14,500000,2.8,3.5,18,1,10.8,9,2024-10-23,No
+EMP1083,Operations,Mid,Seattle,Master,Male,57,2005-03-11,0,82677,3.6,7.2,78,9,4.7,4,2024-09-06,No
+EMP1129,Sales,Director,New York,Bachelor,Non-binary,41,2004-07-07,9,146248,3.5,7.7,29,12,2.9,0,2024-03-12,No
+EMP1263,Engineering,Mid,Remote,High School,Female,55,2011-09-24,11,81935,3.2,7.3,80,12,6.5,0,2024-09-15,No
+EMP1075,Marketing,Director,Remote,Master,,22,2014-02-27,1,173926,3.5,7.6,64,13,8.1,5,2024-05-12,No
+EMP1299,HR,Mid,New York,Bachelor,Male,55,2016-09-02,18,81938,3.7,6.2,41,15,1.7,6,2024-10-11,No
+EMP1370,Operations,Lead,Boston,Bachelor,Male,35,2009-08-18,17,118169,4.1,4.0,69,1,0.0,11,2024-02-24,No
+EMP1368,HR,Lead,San Francisco,Bachelor,Male,22,2021-07-10,11,128398,2.5,8.2,24,9,11.1,7,2024-06-27,No
+EMP1084,Marketing,Director,Remote,Bachelor,Male,41,2011-03-01,,171891,4.6,5.2,1,9,2.6,3,,No
+EMP1314,Sales,Manager,Seattle,Bachelor,,41,2019-01-16,4,124230,4.6,5.0,62,11,9.5,12,2024-04-07,No
+EMP1178,Operations,Junior,Seattle,PhD,Non-binary,56,2009-01-09,1,54309,3.4,3.6,2,3,18.9,4,2024-05-28,No
+EMP1014,HR,Mid,New York,Master,Male,54,2008-08-08,,,3.8,6.1,12,7,8.3,2,2024-05-07,No
+EMP1154,Legal,Mid,Seattle,Bachelor,Female,,2016-04-03,5,76290,-1.0,8.0,64,15,1.2,9,2024-10-12,Yes
+EMP1099,Engineering,Junior,Boston,Bachelor,Non-binary,60,2005-10-28,14,45848,2.7,2.8,19,10,2.2,12,2024-05-18,Yes
+EMP1408,Operations,Mid,Seattle,High School,Female,29,2014-02-21,14,64879,1.9,6.2,32,9,14.1,10,2024-06-26,No
+EMP1127,Marketing,Senior,Remote,PhD,Female,51,2020-09-01,15,,,8.7,28,5,0.2,7,,No
+EMP1194,Sales,Junior,Chicago,Bachelor,Non-binary,43,2019-10-30,10,55018,4.1,7.0,44,6,16.8,9,2024-10-08,No
+EMP1150,HR,Junior,Seattle,Master,Female,32,2016-05-24,8,44577,4.2,9.5,23,3,6.5,9,2024-10-07,No
+EMP1379,Finance,Mid,Seattle,Master,Male,60,2021-06-01,3,,3.8,9.0,72,1,4.7,4,2024-05-23,Yes
+EMP1371,Finance,Director,Remote,Bachelor,Female,40,2014-07-27,17,166735,3.4,7.1,78,12,21.9,8,2024-05-28,Yes
+EMP1316,Marketing,Mid,Remote,Master,Female,54,2015-06-18,0,70452,,5.9,63,3,4.8,8,2024-05-20,No
+EMP1402,Legal,Manager,Boston,PhD,Female,47,2020-10-09,0,161054,5.2,10.0,28,14,2.1,7,2024-08-06,No
+EMP1303,Marketing,Mid,Austin,Bachelor,Female,38,2010-09-03,13,72414,3.4,5.7,15,1,15.5,2,2024-10-30,No
+EMP1147,Marketing,Junior,Chicago,Master,Female,23,2005-12-15,10,45188,,8.0,25,12,2.3,0,2024-08-18,No
+EMP1188,Marketing,Senior,Remote,PhD,Non-binary,46,2009-04-24,11,98157,4.4,,32,5,0.9,7,2024-09-12,Yes
+EMP1376,Finance,Director,Remote,Master,Female,60,2009-12-24,,153069,3.0,8.1,41,9,14.4,1,2024-01-25,No
+EMP1437,HR,Senior,Austin,Master,Female,25,2007-04-18,17,83854,3.1,1.8,31,14,3.8,8,,No
+EMP1157,Marketing,Senior,Austin,Bachelor,Female,33,2022-09-10,19,115046,4.9,6.9,55,6,10.7,7,2024-06-29,No
+EMP1321,engineering,Director,San Francisco,Bachelor,,32,2008-04-01,4,138736,3.3,6.8,4,1,15.5,4,2024-04-09,No
+EMP1065,Sales,Director,Seattle,Master,Female,60,2019-09-29,19,,4.4,7.5,64,6,19.6,0,2024-04-15,No
+EMP1305,Sales,Manager,Remote,Bachelor,Female,51,2007-12-05,9,130527,2.9,4.2,4,2,2.5,5,2024-04-25,No
+EMP1092,Sales,Mid,Boston,Bachelor,Non-binary,59,2021-10-05,7,8000,4.0,9.8,48,9,3.9,11,2024-09-16,No
+EMP1220,Sales,Manager,Seattle,Bachelor,Male,56,2004-06-29,10,152607,4.8,10.0,10,10,6.5,0,2024-01-01,No
+EMP1113,Finance,Senior,Seattle,Bachelor,Female,60,2020-02-20,14,84289,,4.2,32,8,2.2,1,,No
+EMP1195,Operations,Senior,San Francisco,Master,,57,2014-01-25,2,,3.6,5.1,27,1,6.3,9,,No
+EMP1332,Sales,Mid,Remote,Master,Non-binary,38,2019-01-14,9,80139,3.7,7.5,7,14,4.3,3,2024-06-16,No
+EMP1269,Finance,Director,Remote,Master,Male,28,2011-10-17,12,,3.7,6.8,28,6,13.5,2,,No
+EMP1439,Sales,Manager,New York,Master,Male,31,2011-03-05,11,154814,,5.1,63,7,1.9,1,2024-02-13,No
+EMP1033,Legal,Junior,New York,Bachelor,Non-binary,34,2005-05-31,7,42819,3.0,7.9,66,13,6.4,0,2024-05-15,No
+EMP1338,Sales,Director,Austin,PhD,Non-binary,33,2019-06-26,11,166819,2.9,5.6,27,10,10.9,3,2024-01-14,No
+EMP1202,Operations,Junior,Remote,Bachelor,,38,2009-02-05,13,42876,3.5,4.1,14,7,8.0,9,2024-09-28,Yes
+EMP1219,Marketing,Mid,Remote,Bachelor,Female,57,2004-11-01,20,84022,,8.1,6,2,8.4,5,,No
+EMP1417,Operations,Director,Chicago,Bachelor,Female,,2008-06-02,12,190986,4.3,6.2,4,6,6.8,60,2024-04-07,No
+EMP1064,Sales,Director,Remote,Bachelor,Female,53,2014-12-27,16,144247,3.1,8.3,14,3,2.4,8,2024-02-18,Yes
+EMP1275,Legal,Senior,Chicago,Master,,57,2019-09-11,1,103848,2.8,6.1,60,13,2.8,60,2024-09-13,No
+EMP1261,HR,Junior,New York,High School,,38,2018-02-17,0,53793,2.4,7.2,41,5,11.5,2,2024-11-14,Yes
+EMP1213,Engineering,Junior,San Francisco,Bachelor,Female,42,2013-01-30,19,51592,4.3,3.3,51,7,0.5,12,2024-06-23,No
+EMP1298,HR,Mid,Boston,Master,Female,24,2010-09-25,20,69205,3.8,6.9,56,6,6.1,4,2024-08-17,No
+EMP1310,Sales,Lead,Seattle,Master,Male,44,2015-12-20,3,139906,2.4,7.7,43,1,2.2,2,2024-10-04,Yes
+EMP1388,Engineering,Lead,New York,Master,,32,2021-04-29,12,103299,2.9,,48,5,0.2,6,,No
+EMP1419,Marketing,Manager,Remote,High School,Male,61,2014-08-22,17,134128,5.2,,8,2,27.6,10,2024-06-09,No
+EMP1211,Marketing,Director,New York,Master,,42,2018-09-03,12,,3.7,5.8,55,6,1.5,2,2024-09-09,No
+EMP1077,Legal,Manager,Chicago,Master,Male,61,2021-05-02,4,116589,,2.6,70,12,6.4,7,2024-11-17,No
+EMP1206,Operations,Mid,Austin,Master,Female,43,2022-09-07,14,61596,3.4,4.9,2,5,6.8,8,2024-10-14,No
+EMP1361,Marketing,Director,Remote,High School,Non-binary,57,2014-03-09,18,,3.4,6.7,31,3,4.1,1,2024-09-22,No
+EMP1101,Sales,Senior,Boston,High School,Male,57,2007-07-14,18,101761,2.9,6.8,0,6,8.9,9,2024-03-18,Yes
+EMP1364,Sales,Mid,Chicago,Bachelor,Non-binary,35,2004-08-16,12,,,9.3,37,10,3.9,5,2024-02-15,No
+EMP1167,Legal,Mid,Austin,PhD,Non-binary,29,2012-02-03,10,63561,3.2,10.0,53,1,8.4,2,2024-11-20,Yes
+EMP1020,Sales,Director,Austin,Bachelor,,48,2005-01-09,5,160714,2.9,6.2,77,14,13.2,2,2024-11-02,No
+EMP1146,Sales,Senior,Boston,PhD,Female,60,2011-11-03,4,102391,2.3,,36,1,12.7,5,2024-10-06,No
+EMP1079,Sales,Junior,Austin,Bachelor,Female,23,2004-08-29,16,44898,3.2,3.7,63,2,14.6,2,2024-05-14,No
+EMP1055,Sales,Mid,San Francisco,Master,Male,33,2022-10-16,,82025,3.8,7.0,74,5,10.3,10,2024-02-24,Yes
+EMP1241,Legal,Lead,Seattle,PhD,Female,43,2023-03-01,1,119357,3.2,6.3,76,15,0.4,5,2024-07-14,Yes
+EMP1295,Finance,Manager,Austin,Bachelor,Non-binary,60,2009-10-02,7,161382,1.8,4.5,39,11,4.4,8,2024-08-10,No
+EMP1089,HR,Mid,Austin,PhD,,34,2011-06-21,14,72796,,6.1,8,5,9.7,8,2024-03-31,No
+EMP1186,Sales,Mid,Chicago,High School,,40,2012-07-30,13,60117,3.6,6.8,50,6,3.6,9,2024-08-20,No
+EMP1051,Sales,Lead,Chicago,Master,Female,28,2005-01-21,20,135024,5.2,,66,7,5.0,12,2024-07-13,No
+EMP1301,Legal,Lead,Seattle,Bachelor,Non-binary,33,2013-01-29,16,110096,4.3,,25,1,12.3,9,2024-05-18,No
+EMP1233,Operations,Senior,New York,PhD,Male,34,2023-01-28,15,,3.1,7.5,18,9,1.2,10,2024-06-09,No
+EMP1289,Legal,Mid,Remote,Bachelor,Female,,2008-04-14,2,80411,2.4,5.5,68,3,2.4,6,2024-01-06,No
+EMP1155,HR,Director,Remote,Master,Non-binary,,2018-02-14,20,181130,3.5,3.1,49,6,9.3,12,2024-09-09,No
+EMP1204,Marketing,Senior,Remote,Bachelor,Female,55,2023-10-07,0,107167,4.5,4.9,46,13,2.6,8,2024-09-09,No
+EMP1425,HR,Lead,Remote,Bachelor,,38,2007-04-13,1,125839,4.1,3.7,25,10,12.8,10,2024-02-29,No
+EMP1384,Engineering,Senior,San Francisco,High School,Male,26,2015-06-12,2,102321,4.1,5.7,16,10,0.9,3,2024-12-18,Yes
+EMP1320,operations,Mid,Austin,Bachelor,Non-binary,46,2005-05-03,0,86702,,7.2,76,5,10.7,11,2024-05-21,No
+EMP1159,Sales,Director,Remote,Bachelor,Female,47,2022-01-19,11,180969,5.8,7.3,27,9,3.4,7,2024-07-06,No
+EMP1255,Legal,Mid,Austin,PhD,Male,42,2019-11-08,10,69708,3.2,3.8,28,4,4.7,11,2024-02-29,No
+EMP1156,Operations,Mid,Seattle,Bachelor,,55,2014-10-12,4,59960,3.1,7.6,70,8,4.7,12,2024-05-15,No
+EMP1149,HR,Manager,San Francisco,High School,Male,32,2007-02-15,1,,3.8,6.1,47,13,15.3,5,2024-12-21,No
+EMP1448,Engineering,Director,Seattle,Bachelor,Female,36,2019-05-21,14,183510,3.6,9.7,63,15,0.4,5,2024-12-10,No
+EMP1171,Marketing,Senior,Remote,Bachelor,Male,40,2019-04-05,20,91563,3.5,,20,3,10.7,2,2024-05-22,No
+EMP1236,Legal,Senior,Remote,PhD,Male,,2010-09-05,,95469,3.2,7.3,51,9,8.2,12,2024-04-12,No
+EMP1345,Finance,Lead,Chicago,Bachelor,Non-binary,50,2009-09-01,17,106708,,5.2,59,15,2.0,12,2024-04-24,No
+EMP1074,Sales,Mid,Boston,PhD,,52,2015-08-07,19,8000,3.2,7.6,24,2,25.0,1,2024-04-01,No
+EMP1006,Marketing,Director,Austin,PhD,Female,32,2018-01-30,8,183553,,,39,11,29.2,8,2024-08-15,No
+EMP1041,HR,Manager,Austin,Master,Non-binary,38,2004-05-19,4,149426,3.0,6.6,8,14,14.6,10,2024-11-04,No
+EMP1134,engineering,Junior,Austin,Master,Male,39,2015-04-23,18,,3.8,6.5,8,6,10.1,5,2024-02-14,No
+EMP1165,Engineering,Director,Boston,Bachelor,Male,49,2004-09-04,9,179892,3.7,8.5,66,9,8.5,1,2024-04-29,No
+EMP1131,HR,Manager,San Francisco,Bachelor,Non-binary,48,2020-06-27,5,,4.4,8.4,25,1,1.5,7,2024-07-03,No
+EMP1390,Legal,Director,New York,Master,Male,43,2011-09-30,1,181557,2.0,7.9,20,12,1.1,9,2024-11-13,No
+EMP1270,HR,Senior,Boston,PhD,Non-binary,24,2011-01-23,19,,4.3,7.4,5,13,2.6,2,2024-02-26,No
+EMP1294,Sales,Manager,Austin,Bachelor,Female,60,2020-08-28,13,140666,2.3,5.1,43,1,1.3,1,2024-02-07,Yes
+EMP1184,finance,Mid,Boston,Master,Female,42,2021-09-14,11,59919,2.6,7.2,2,10,11.1,2,2024-08-07,No
+EMP1067,Operations,Mid,Chicago,Bachelor,,27,2013-12-22,6,63542,2.3,8.3,14,2,8.3,2,2024-01-12,No
+EMP1436,Legal,Director,Boston,High School,Male,39,2009-08-29,0,166082,,9.9,37,6,8.7,3,2024-03-21,No
+EMP1449,Marketing,Senior,Austin,Master,Male,60,2008-11-03,18,112875,2.6,8.6,68,1,1.4,3,2024-06-21,No
+EMP1317,Legal,Senior,Remote,Master,Female,58,2010-03-29,0,111707,3.4,,31,1,3.9,4,2024-08-23,No
+EMP1177,Legal,Junior,San Francisco,High School,,58,2004-03-16,7,48729,,9.1,68,3,14.1,10,2024-01-31,No
+EMP1331,Operations,Director,Austin,Bachelor,Male,35,2010-04-15,,170554,3.5,6.4,79,1,4.3,8,,No
+EMP1347,Operations,Senior,San Francisco,Bachelor,Male,59,2008-08-09,18,106174,3.6,7.2,64,11,1.5,5,,No
+EMP1004,HR,Lead,Chicago,PhD,Female,56,2022-03-15,1,130946,3.1,9.2,27,13,9.4,3,2024-08-12,No
+EMP1413,Engineering,Manager,Seattle,Master,Non-binary,23,2016-06-27,5,135639,5.7,6.4,45,15,8.8,12,2024-12-19,Yes
+EMP1445,Operations,Lead,Remote,Bachelor,Male,30,2010-09-24,4,,,6.1,20,13,4.4,10,2024-12-11,Yes
+EMP1114,Finance,Senior,Remote,Bachelor,Female,38,2014-06-28,16,115063,2.9,6.6,10,5,3.3,7,2024-10-15,No
+EMP1389,Finance,Lead,Chicago,Master,Female,25,2009-08-12,8,126691,3.9,9.8,11,10,1.2,2,2024-04-16,No
+EMP1005,marketing,Junior,Remote,Bachelor,,42,2019-07-26,17,54378,2.4,7.6,79,11,11.6,11,2024-07-13,No
+EMP1030,Sales,Director,Remote,High School,Non-binary,47,2018-07-08,18,,2.6,1.1,8,2,6.8,3,2024-07-16,No
+EMP1116,legal,Senior,Chicago,Master,,55,2015-06-27,13,114963,4.5,5.2,33,12,3.5,6,2024-01-08,No
+EMP1136,Legal,Lead,Seattle,PhD,Male,32,2023-10-01,8,98510,3.5,9.8,16,12,3.9,6,2024-10-06,No
+EMP1072,HR,Mid,New York,Bachelor,Male,,2007-08-26,5,86397,5.1,7.8,27,5,0.3,9,2024-08-18,Yes
+EMP1060,Engineering,Lead,San Francisco,Bachelor,Male,46,2022-10-30,19,139089,3.8,7.2,56,9,4.0,4,2024-02-04,No
+EMP1203,Engineering,Lead,San Francisco,Master,Male,22,2006-04-10,4,143174,4.6,7.2,7,13,7.1,12,2024-11-24,No
+EMP1318,Engineering,Senior,Chicago,High School,Non-binary,42,2011-08-25,16,113920,3.5,5.5,55,5,4.6,7,2024-12-08,No
+EMP1343,Legal,Mid,Austin,Master,Non-binary,29,2012-12-25,7,80664,,7.0,25,2,13.8,10,2024-09-09,Yes
+EMP1162,sales,Senior,Chicago,Bachelor,Non-binary,43,2012-06-10,1,80903,4.9,3.7,61,12,0.5,9,2024-08-20,No
+EMP1393,Marketing,Director,San Francisco,PhD,,42,2014-12-29,16,158710,3.2,8.0,9,9,14.4,4,2024-12-10,No
+EMP1266,sales,Director,Chicago,Bachelor,Male,25,2016-07-29,6,163089,2.6,9.3,44,9,14.0,8,2024-08-29,No
+EMP1356,Engineering,Mid,New York,High School,Female,35,2004-11-17,8,71197,3.4,4.7,60,7,9.1,10,2024-02-19,No
+EMP1231,Engineering,Manager,Boston,Bachelor,Non-binary,25,2023-04-21,7,146881,,6.0,66,1,3.3,10,2024-04-27,Yes
+EMP1260,Operations,Manager,Seattle,High School,Male,36,2021-02-12,12,121371,5.0,3.9,26,9,11.8,10,2024-08-27,No
+EMP1240,Sales,Junior,Boston,Bachelor,Non-binary,,2015-05-07,9,52276,3.8,9.2,71,15,2.7,3,2024-06-03,No
+EMP1292,Marketing,Lead,San Francisco,PhD,Female,31,2013-04-26,,108636,3.5,6.4,32,15,2.1,8,2024-09-02,No
+EMP1058,HR,Manager,Remote,Master,Non-binary,,2016-04-07,1,137668,3.4,10.0,26,9,9.0,2,2024-09-16,No
+EMP1313,HR,Senior,New York,Master,Non-binary,49,2018-10-04,15,92358,2.2,7.6,8,13,24.5,5,2024-03-29,No
+EMP1362,HR,Mid,Remote,PhD,Male,48,2022-08-09,,83787,5.3,8.0,44,3,7.1,10,2024-07-15,No
+EMP1148,Legal,Lead,Austin,Master,Non-binary,28,2017-08-29,0,103655,3.6,5.4,55,2,4.4,11,2024-03-05,No
+EMP1386,Operations,Lead,Boston,Bachelor,Male,38,2009-07-21,4,112293,3.0,6.2,55,14,2.1,60,2024-12-23,No
+EMP1435,Engineering,Senior,Boston,Bachelor,Non-binary,37,2013-03-03,18,87913,4.7,8.7,50,1,2.6,3,2024-07-03,No
+EMP1365,Operations,Director,New York,Bachelor,Male,62,2006-07-31,14,,,,51,5,20.7,1,2024-07-07,Yes
+EMP1138,Legal,Director,Boston,Bachelor,,32,2008-08-14,12,,3.1,7.6,72,3,13.7,0,2024-04-26,No
+EMP1049,Engineering,Junior,Seattle,Master,Non-binary,24,2023-03-29,10,43470,4.0,,34,10,8.8,7,2024-10-29,No
+EMP1274,Operations,Lead,Austin,Bachelor,Male,57,2012-12-11,19,118949,3.6,5.0,25,11,12.7,1,2024-04-16,No
+EMP1251,Finance,Lead,Remote,PhD,Non-binary,,2019-08-28,4,107208,3.4,7.9,30,3,12.4,11,2024-07-06,No
+EMP1210,HR,Senior,New York,Master,,48,2008-08-10,12,,,6.3,47,2,4.1,5,2024-09-20,No
+EMP1086,Operations,Director,San Francisco,PhD,,33,2016-02-05,0,176248,3.4,5.6,67,7,10.7,3,2024-04-12,No
+EMP1192,Sales,Lead,New York,Bachelor,Female,23,2009-03-20,7,131542,3.9,8.8,79,12,4.5,9,2024-11-21,Yes
+EMP1226,Operations,Senior,Chicago,Bachelor,Male,58,2022-01-16,3,81392,4.0,4.4,10,12,0.9,3,,No
+EMP1247,Marketing,Mid,Remote,Master,Female,48,2019-10-10,,62874,3.2,6.3,26,13,2.4,9,2024-11-29,No
+EMP1245,Engineering,Mid,Boston,High School,Non-binary,41,2018-02-14,18,87475,2.4,3.4,27,4,10.6,10,2024-02-07,No
+EMP1110,Finance,Manager,Remote,PhD,Male,42,2008-03-26,1,153393,3.3,9.1,51,5,3.2,1,2024-11-07,No
+EMP1237,hr,Director,Chicago,High School,Female,26,2012-09-13,,,2.9,5.7,54,6,7.9,2,2024-11-28,No
+EMP1325,Marketing,Lead,New York,Bachelor,Non-binary,22,2006-03-25,3,128149,3.6,3.7,78,1,27.9,1,2024-05-19,Yes
+EMP1333,Finance,Mid,Austin,Master,Female,59,2004-04-16,16,,4.9,8.5,52,10,22.3,5,2024-06-22,No
+EMP1395,Finance,Mid,Boston,Master,Male,44,2008-05-24,4,83648,4.0,5.7,14,4,0.3,1,2024-11-26,No
+EMP1126,HR,Director,New York,Bachelor,Male,30,2017-06-24,19,180697,3.9,6.1,30,2,11.3,0,2024-04-30,No
+EMP1016,Operations,Senior,New York,Master,Non-binary,40,2023-07-08,11,93844,,8.7,48,1,0.6,6,2024-03-19,Yes
+EMP1277,Sales,Junior,San Francisco,Master,,51,2023-06-14,7,39837,2.1,5.3,5,9,8.0,4,2024-12-03,Yes
+EMP1360,Engineering,Senior,Remote,Bachelor,Female,58,2006-04-21,,,4.7,8.7,28,5,11.0,2,2024-06-10,Yes
+EMP1257,HR,Junior,Remote,PhD,Female,61,2021-07-04,13,51824,5.3,2.2,11,14,11.1,0,,No
+EMP1387,Finance,Junior,New York,High School,Female,45,2012-05-27,12,55964,2.9,9.3,24,14,9.4,4,2024-09-30,No
+EMP1224,Finance,Senior,Chicago,Bachelor,Female,45,2021-03-13,,110186,5.2,4.3,65,15,7.0,12,2024-01-13,Yes
+EMP1053,Operations,Mid,Seattle,Bachelor,,28,2023-02-09,16,83054,3.3,5.8,62,14,1.9,10,2024-01-08,Yes
+EMP1125,HR,Director,Boston,PhD,Male,62,2017-01-07,9,,,1.0,9,2,0.5,9,2024-09-12,No
+EMP1055,Sales,Mid,San Francisco,Master,Male,33,2022-10-16,,82025,3.8,7.0,74,5,10.3,10,2024-02-24,Yes
+EMP1248,Legal,Manager,Boston,High School,Non-binary,62,2005-05-17,17,133884,3.4,6.2,72,8,8.1,9,2024-10-15,No
+EMP1309,Operations,Manager,Chicago,Master,Non-binary,47,2012-04-09,,119376,3.2,,34,11,5.2,7,2024-12-29,Yes
+EMP1013,Engineering,Senior,Boston,Bachelor,Male,54,2018-04-16,7,96189,4.1,6.7,16,15,5.4,2,2024-02-01,No
+EMP1057,sales,Manager,Boston,Master,Male,38,2018-10-22,9,126354,,9.4,15,7,1.7,2,2024-08-24,Yes
+EMP1281,HR,Director,New York,PhD,Male,22,2018-06-07,,,7.0,,16,4,3.8,7,2024-09-19,No
+EMP1070,Marketing,Director,New York,PhD,Male,51,2009-02-23,13,147902,4.2,5.4,56,14,14.1,5,2024-01-19,No
+EMP1106,Marketing,Director,Boston,Master,Female,,2012-04-12,7,172453,4.2,5.5,33,6,9.1,3,2024-11-17,No
+EMP1253,Finance,Senior,Austin,Bachelor,Non-binary,24,2019-07-19,19,106312,,5.5,7,12,0.9,2,2024-02-14,No
+EMP1028,finance,Lead,Seattle,Bachelor,Male,30,2017-03-13,11,104633,2.8,5.6,65,5,1.8,11,2024-05-13,No
+EMP1105,Engineering,Director,Boston,Bachelor,Non-binary,,2006-01-21,16,162419,3.4,7.7,19,11,3.5,7,,No
+EMP1350,HR,Junior,Boston,Master,Non-binary,50,2007-09-22,8,54803,4.4,5.4,11,12,4.3,12,2024-05-11,No
+EMP1306,Marketing,Junior,Chicago,Bachelor,Male,,2014-02-10,11,54942,,8.5,66,14,8.2,12,2024-08-01,No
+EMP1097,HR,Lead,Seattle,Bachelor,Male,43,2018-06-04,2,,5.0,4.8,35,4,20.1,10,2024-01-10,No
+EMP1119,Marketing,Junior,Remote,Bachelor,Female,42,2015-11-12,13,52920,,5.8,64,12,19.3,3,2024-09-06,No
+EMP1201,marketing,Director,Austin,PhD,Male,42,2018-07-02,9,162899,3.4,5.7,10,11,7.2,10,2024-04-06,No
+EMP1019,Marketing,Lead,Boston,Bachelor,Female,60,2005-05-17,,101596,3.5,6.2,26,11,4.2,10,2024-01-07,No
+EMP1407,Operations,Junior,Austin,Bachelor,Male,43,2013-03-25,8,,3.4,10.0,70,14,3.7,9,2024-03-29,Yes
+EMP1175,Legal,Manager,Remote,PhD,Female,36,2019-07-08,17,133462,,,56,12,3.3,3,2024-05-14,No
+EMP1027,Engineering,Lead,San Francisco,Master,Non-binary,51,2009-12-23,0,99805,3.2,10.0,77,1,1.7,12,2024-01-17,Yes
+EMP1193,Sales,Director,New York,High School,Male,40,2007-05-15,19,137010,3.1,7.1,28,13,12.0,1,2024-09-24,No
+EMP1024,Sales,Manager,Austin,Master,,28,2018-02-16,,157719,4.6,7.2,75,11,8.9,1,2024-06-29,Yes
+EMP1353,Engineering,Director,New York,Master,Female,38,2006-07-20,18,149817,3.4,6.5,23,4,4.1,7,,No
+EMP1342,Marketing,Lead,San Francisco,Master,Female,51,2019-04-11,18,123034,2.3,,1,11,9.0,10,2024-04-02,No
+EMP1268,Legal,Lead,San Francisco,Bachelor,,35,2014-06-07,13,126203,5.0,5.2,38,5,1.9,0,2024-06-10,No
+EMP1329,Engineering,Manager,Remote,Bachelor,Male,28,2007-02-02,14,152248,3.1,9.2,78,3,7.1,11,2024-05-27,No
+EMP1181,Marketing,Lead,New York,PhD,,39,2021-10-28,14,119295,5.1,5.7,30,10,25.9,4,2024-03-08,No
+EMP1140,HR,Junior,Austin,Bachelor,Female,55,2006-06-07,4,51106,4.1,5.5,22,1,15.8,10,2024-05-16,No
+EMP1197,Operations,Manager,Boston,High School,Female,30,2022-11-28,17,135025,4.3,5.8,45,13,10.9,2,2024-10-12,No
+EMP1235,marketing,Manager,San Francisco,Master,,40,2010-12-23,6,,4.3,5.2,8,2,18.0,3,2024-11-14,No
+EMP1034,Marketing,Mid,Austin,High School,,50,2018-04-13,18,82517,4.8,3.4,60,6,3.0,7,2024-01-08,No
+EMP1071,Legal,Mid,Chicago,High School,Female,26,2009-02-24,,66849,5.2,8.5,50,9,12.1,0,2024-12-23,Yes
+EMP1189,Legal,Senior,New York,High School,Female,55,2009-01-26,4,113711,3.7,8.7,52,4,4.0,12,2024-08-30,No
+EMP1207,Engineering,Junior,Remote,Master,Male,36,2019-09-21,2,44880,3.1,4.2,34,7,9.8,2,2024-06-04,No
+EMP1026,Marketing,Lead,Boston,Bachelor,Male,,2005-06-04,15,127707,3.9,1.0,16,11,11.7,11,,No
+EMP1349,Engineering,Mid,Boston,Bachelor,Female,29,2023-03-09,,,3.6,6.6,9,8,5.2,4,2024-10-30,No
+EMP1160,Operations,Manager,San Francisco,Bachelor,Male,49,2006-06-13,13,128571,3.4,9.4,67,14,7.0,5,2024-02-27,No
+EMP1406,Operations,Lead,New York,Master,Female,43,2011-02-01,3,105177,3.4,8.6,46,5,23.0,8,2024-01-21,No
+EMP1062,Operations,Senior,Seattle,Master,Male,55,2007-03-19,,117569,3.5,,6,7,4.4,1,2024-08-23,No
+EMP1135,Engineering,Senior,San Francisco,Bachelor,Male,49,2018-09-29,17,99537,2.7,5.4,45,3,2.4,4,2024-06-04,No
+EMP1334,Operations,Senior,Austin,Master,Male,52,2017-07-12,18,84414,3.4,7.5,6,8,3.4,10,2024-03-05,No
+EMP1335,Marketing,Director,Austin,Bachelor,Non-binary,42,2023-01-15,13,169249,,6.4,54,2,7.7,9,2024-03-15,No
+EMP1288,Marketing,Director,Seattle,Bachelor,Non-binary,46,2018-08-04,12,184355,2.9,9.1,50,8,11.2,4,2024-10-21,No
+EMP1161,Marketing,Manager,Austin,Master,Non-binary,61,2016-01-05,6,,3.1,2.8,8,5,7.5,5,2024-02-11,Yes
+EMP1415,HR,Senior,Austin,Master,Male,23,2011-10-11,0,105372,2.6,10.0,80,1,8.7,0,2024-04-23,No
+EMP1087,Legal,Senior,Boston,Bachelor,Male,32,2009-05-11,4,101882,2.3,,42,5,0.9,3,2024-01-26,No
+EMP1250,HR,Lead,Remote,Master,Female,22,2017-02-28,19,133343,2.8,6.9,22,2,18.1,9,2024-03-29,No
+EMP1372,Operations,Senior,Seattle,Bachelor,,59,2020-02-08,1,,2.2,,24,10,5.5,0,2024-01-13,Yes
+EMP1061,Marketing,Manager,Austin,Master,Male,29,2018-12-05,4,116988,3.6,,22,1,5.0,6,2024-06-14,No
+EMP1145,Sales,Mid,Chicago,Master,Male,42,2021-06-09,17,85037,2.8,6.3,10,3,8.7,6,2024-09-18,No
+EMP1375,Sales,Manager,New York,PhD,Female,45,2016-07-22,8,136065,4.4,6.7,71,4,13.0,11,2024-10-18,Yes
+EMP1046,HR,Senior,Seattle,High School,Male,26,2013-03-11,15,,3.5,8.2,75,10,2.7,2,2024-03-13,No
+EMP1383,Legal,Director,New York,PhD,,,2006-06-28,8,152967,,5.6,31,5,0.2,10,2024-04-15,Yes
+EMP1032,HR,Lead,San Francisco,Bachelor,,55,2011-09-18,19,,5.3,,55,15,19.2,11,2024-03-03,No
+EMP1124,Marketing,Mid,Austin,Bachelor,Non-binary,58,2004-11-20,12,9500,4.0,7.9,60,5,9.5,6,2024-12-13,Yes
+EMP1432,Finance,Junior,Boston,High School,,28,2016-10-17,8,55026,3.6,8.0,53,14,7.7,10,2024-08-14,No
+EMP1348,HR,Mid,Seattle,PhD,Male,42,2016-02-16,13,64132,2.9,6.7,66,3,11.8,10,2024-02-29,No
+EMP1427,Operations,Manager,Austin,Master,Male,28,2013-07-09,2,120391,7.0,8.0,53,7,0.8,11,2024-09-25,Yes
+EMP1151,Finance,Senior,Boston,PhD,Male,41,2010-05-23,,116472,3.2,6.4,39,14,0.4,3,2024-04-02,No
+EMP1444,Finance,Director,Chicago,High School,Female,23,2007-09-28,0,143363,3.9,7.2,41,1,10.7,4,2024-04-25,No
+EMP1405,Operations,Junior,Seattle,Bachelor,Female,,2011-05-31,5,55773,3.1,6.0,32,4,9.6,0,2024-10-18,No
+EMP1123,Engineering,Mid,New York,Bachelor,Male,,2008-07-18,19,,,,9,4,7.0,6,2024-07-05,No
+EMP1311,hr,Lead,Remote,Master,Male,30,2019-11-29,2,101655,3.7,10.0,0,11,8.8,3,,Yes
+EMP1063,Engineering,Mid,Austin,Bachelor,Non-binary,46,2008-06-26,1,76481,4.0,4.7,38,5,3.1,2,2024-02-06,No
+EMP1254,Engineering,Senior,Austin,Bachelor,Male,36,2017-10-10,15,92165,3.8,5.6,18,9,6.1,4,2024-01-03,No
+EMP1369,Finance,Senior,Remote,Bachelor,,61,2008-01-25,18,83954,3.8,7.9,35,3,9.5,12,2024-12-11,No
+EMP1340,Marketing,Senior,New York,Bachelor,,60,2017-02-16,9,103185,,7.8,48,4,4.6,7,2024-08-09,No
+EMP1182,Legal,Junior,San Francisco,Bachelor,Female,59,2016-07-28,18,43385,3.6,10.0,44,4,8.1,8,2024-04-11,No
+EMP1441,Operations,Lead,Seattle,Master,,,2010-12-27,,119493,2.9,8.0,34,10,10.8,9,2024-08-30,Yes
+EMP1172,Marketing,Director,San Francisco,Master,Female,47,2015-02-13,12,191687,3.0,,3,14,11.0,8,,No
+EMP1396,Engineering,Junior,San Francisco,Master,Male,22,2014-11-20,9,44299,3.6,7.3,0,4,0.7,11,2024-08-10,No
+EMP1100,Marketing,Director,Seattle,Master,Male,33,2004-11-23,5,162145,4.4,5.3,66,10,2.4,4,2024-01-10,No
+EMP1043,Finance,Manager,New York,Master,Male,58,2020-11-18,8,134386,1.9,8.7,48,13,6.6,2,2024-05-19,No
+EMP1411,Sales,Manager,Austin,High School,Male,27,2020-12-21,1,,3.7,10.0,4,11,19.2,5,2024-11-09,No
+EMP1228,Sales,Lead,Austin,Bachelor,Female,32,2020-11-20,8,,2.2,5.1,26,6,2.6,3,2024-02-19,Yes
+EMP1054,Marketing,Manager,Chicago,Master,Female,59,2011-03-08,12,119645,3.9,4.5,30,5,3.8,2,2024-02-06,No
+EMP1302,Sales,Mid,Chicago,PhD,Male,22,2013-03-13,11,,2.1,5.7,9,1,7.0,0,2024-10-24,No
+EMP1212,Sales,Junior,San Francisco,Bachelor,,35,2007-05-21,0,54297,3.5,3.5,71,10,16.3,7,2024-04-03,Yes
+EMP1080,Finance,Manager,Seattle,PhD,Non-binary,48,2017-12-28,13,118091,4.2,8.1,21,5,6.4,8,,No
+EMP1045,Engineering,Mid,Boston,Bachelor,,40,2010-01-05,6,75354,4.0,8.8,75,2,10.0,1,2024-09-29,No
+EMP1430,Marketing,Senior,Boston,High School,Female,43,2021-09-14,13,,5.1,4.9,3,2,15.1,4,2024-02-28,Yes
+EMP1023,Finance,Director,San Francisco,PhD,Female,62,2011-06-26,13,197474,3.0,6.1,16,7,4.7,0,2024-06-12,No
+EMP1230,Legal,Lead,Seattle,Master,Female,35,2019-12-16,3,124914,-0.5,4.6,16,1,5.5,10,2024-08-21,Yes
+EMP1359,Finance,Lead,Austin,Bachelor,Non-binary,54,2013-12-25,,140286,4.5,7.2,58,9,6.6,12,2024-06-25,No
+EMP1040,Sales,Manager,Chicago,High School,Female,57,2010-02-28,6,118999,3.7,7.5,33,2,6.1,8,,No
+EMP1117,Engineering,Senior,Austin,Bachelor,Female,49,2020-03-13,17,116786,,5.2,37,15,4.1,10,2024-05-13,No
+EMP1163,Marketing,Senior,New York,PhD,,44,2005-10-18,16,112436,,6.9,66,14,7.0,10,,No
+EMP1297,Legal,Junior,Chicago,Master,Female,27,2015-06-11,13,38991,3.6,8.4,69,14,3.4,8,2024-09-01,No
+EMP1199,Operations,Junior,Remote,Bachelor,Male,28,2010-04-19,9,,3.2,3.9,68,10,0.2,12,2024-07-14,No
+EMP1217,Finance,Manager,New York,Bachelor,Female,,2005-12-28,,160358,3.4,4.9,78,14,9.5,7,,No
+EMP1319,Engineering,Senior,Remote,Bachelor,,59,2020-11-05,1,85820,3.9,,7,5,12.7,3,2024-10-20,No
+EMP1447,Operations,Manager,Boston,High School,Male,55,2011-06-25,8,154369,3.5,,50,3,3.9,1,2024-01-12,No
+EMP1038,HR,Manager,Chicago,Bachelor,Male,34,2022-01-13,7,125132,,,4,4,2.9,0,,Yes
+EMP1414,Operations,Junior,Seattle,Master,Female,29,2022-04-15,3,,3.7,5.0,64,1,21.3,0,2024-07-04,No
+EMP1010,Marketing,Director,Austin,High School,Non-binary,34,2006-08-29,5,,2.9,3.6,48,3,3.5,3,2024-11-08,Yes
+EMP1183,Operations,Lead,Chicago,Bachelor,Female,62,2015-03-23,0,114528,3.2,9.0,28,4,5.3,6,2024-01-14,No
+EMP1287,Marketing,Director,Seattle,PhD,Female,53,2009-10-12,12,193616,3.4,6.5,28,3,2.1,4,2024-03-17,No
+EMP1094,Engineering,Manager,Boston,Bachelor,Male,25,2023-07-17,13,110966,4.4,5.7,39,12,8.0,12,2024-06-13,No
+EMP1019,Marketing,Lead,Boston,Bachelor,Female,60,2005-05-17,,101596,3.5,6.2,26,11,4.2,10,2024-01-07,No
+EMP1323,Marketing,Senior,Seattle,Master,Non-binary,62,2005-11-09,12,100101,3.4,6.3,21,13,2.5,4,2024-08-08,No
+EMP1036,engineering,Director,San Francisco,High School,Female,46,2022-08-12,7,139438,3.1,6.0,63,12,6.3,11,,No
+EMP1025,Marketing,Lead,Austin,Master,Female,59,2012-04-03,9,,2.8,5.8,3,9,17.1,8,2024-03-13,No
+EMP1420,Legal,Director,Remote,Bachelor,Male,51,2004-11-09,16,,3.1,4.2,48,9,12.0,6,2024-07-27,No
+EMP1205,Marketing,Manager,Austin,High School,Non-binary,26,2022-05-07,18,126731,3.6,,35,9,2.2,5,2024-06-07,Yes
+EMP1102,Finance,Mid,Remote,PhD,Female,43,2016-04-29,4,78383,-0.5,9.0,36,1,13.2,1,2024-05-31,Yes
+EMP1026,Marketing,Lead,Boston,Bachelor,Male,,2005-06-04,15,127707,3.9,1.0,16,11,11.7,11,,No
+EMP1215,Marketing,Mid,Remote,Bachelor,Male,40,2018-09-30,11,67124,3.0,5.0,33,5,5.2,10,2024-03-01,Yes
+EMP1307,Marketing,Director,Chicago,Master,Male,61,2023-06-12,18,156301,,7.8,16,12,6.1,3,,Yes
+EMP1112,Operations,Senior,Seattle,Bachelor,Male,39,2020-01-18,,95890,3.1,6.1,29,3,17.6,2,2024-05-18,No
+EMP1264,Marketing,Junior,Remote,High School,,27,2007-05-30,7,43627,5.1,,1,15,3.8,4,2024-04-26,No
+EMP1336,Sales,Manager,New York,High School,Female,45,2013-10-13,18,133986,2.6,9.0,20,8,9.7,8,2024-08-07,No
+EMP1103,Engineering,Lead,Seattle,Bachelor,Male,,2010-10-13,6,,,8.4,43,14,13.2,2,2024-12-18,No
+EMP1050,Engineering,Lead,Remote,Bachelor,Female,32,2017-09-26,15,119505,,4.6,29,14,7.6,11,,No
+EMP1367,Marketing,Manager,Seattle,Bachelor,Male,37,2020-10-07,16,144306,3.5,5.9,46,11,4.1,9,2024-01-11,No
+EMP1416,Operations,Lead,Chicago,Bachelor,Male,59,2020-09-22,4,,2.8,7.4,74,5,7.5,11,2024-07-30,No
